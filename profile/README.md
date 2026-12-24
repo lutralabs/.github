@@ -1,18 +1,20 @@
 # Lutra Labs
 
-**LutraID by Lutra Labs** is a platform for issuing and verifying digital credentials for the EU Digital Identity (EUDI) Wallet under eIDAS 2.0. Organizations use it to issue credentials to EUDI Wallets and to request and verify them, through a web console and an API, either on LutraID Cloud or self-hosted.
+**LutraID by Lutra Labs** is a platform for issuing and verifying digital credentials with the European Digital Identity (EUDI) Wallet under eIDAS 2.0. Organizations use it to issue credentials to wallets, verify the credentials that people present, and collect qualified electronic signatures (QES). It works through a web console and an API, on LutraID Cloud or self-hosted.
+
+The sandbox is free, with no card required. Support for the European Business Wallet is in beta.
 
 ## Who it is for
 
-- **Issuers**: public bodies, universities and companies that issue credentials such as diplomas, licences, memberships or employee IDs to wallets.
-- **Relying parties**: services that request and verify credentials from a wallet instead of collecting documents.
-- **Integrators**: software vendors and platforms that build issuing and verification into their own products over the API.
+- **Issuers**: public bodies, universities and companies that issue credentials such as diplomas, licences, memberships or employee IDs.
+- **Relying parties**: services that verify credentials from a wallet, online or in person, instead of collecting documents.
+- **Integrators**: software vendors and platforms that build issuance and verification into their own products through the API.
 
 ## Standards
 
-OpenID4VCI, OpenID4VP, SD-JWT VC, ISO/IEC 18013-5 mdoc and the eIDAS 2.0 / EUDI Architecture and Reference Framework.
+LutraID implements OpenID4VCI, OpenID4VP, SD-JWT VC and ISO/IEC 18013-5 mdoc, and follows the EUDI Architecture and Reference Framework.
 
-Lutra Labs is an associated partner in the WE BUILD EUDI Wallet large-scale pilot.
+Lutra Labs is an associated partner in WE BUILD, a large-scale pilot for the EUDI Wallet.
 
 ## Links
 
@@ -23,4 +25,4 @@ Lutra Labs is an associated partner in the WE BUILD EUDI Wallet large-scale pilo
 - EUDI Hub: [eudi.lutralabs.io](https://eudi.lutralabs.io), a plain-language guide to the EUDI Wallet and eIDAS 2.0, in Slovenian and English
 - Contact: [info@lutralabs.io](mailto:info@lutralabs.io) · [LinkedIn](https://www.linkedin.com/company/lutras)
 
-Lutra Labs is a deep tech R&D studio in Slovenia working on digital identity, cryptography and distributed systems.
+Lutra Labs is a deep-tech R&D studio based in Slovenia, working on digital identity, cryptography and distributed systems.
